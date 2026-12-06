@@ -1,0 +1,32 @@
+	apt update
+	apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virt-manager
+	sudo usermod -aG libvirt,kvm $USER
+	# faça logout (encerrar sessão) e login novamente.
+
+	login:			root
+	localhost:		setup-alpine
+	keyboard:		br
+	variant:		br
+	hostname: 		ENTER
+	interface: 		ENTER
+		eth0		ENTER
+		dhcp		ENTER
+		auto		ENTER
+	senha Root:		*****
+	repita a senha:		*****
+	timezone:		America/
+	sub-timezone:		Recife
+	proxy:			ENTER
+	mirror:			f
+	user:			ENTER
+	openssh			ENTER
+	prohibit-pass		ENTER
+	ssh-key			ENTER
+	disco			vda
+	would			sys
+	Erase disk		y
+	reiniciar:		reboot
+
+	cat /etc/os-release | nl
+	free -h
+	df -h
